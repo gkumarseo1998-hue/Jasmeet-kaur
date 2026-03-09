@@ -1,0 +1,849 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Jasmeet Kaur | Social Media Expert in Delhi</title>
+<meta name="description" content="Jasmeet Kaur — Social Media Expert in Delhi. Personal social media strategy, Instagram growth, Facebook ads, LinkedIn branding, YouTube strategy. Not an agency — just me, personally. Email: Jasmeetkaursales@gmail.com"/>
+<meta name="keywords" content="social media expert delhi, social media manager delhi, instagram growth delhi, facebook ads delhi, linkedin expert delhi, jasmeet kaur social media"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Epilogue:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet"/>
+<style>
+/* ══════════════════════════════════════
+   TOKENS
+══════════════════════════════════════ */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --lime:#d3fc03;
+  --yellow:#f8fc03;
+  --red:#fc3003;
+  --black:#000;
+  /* unique palette — deep near-black with violet undertone */
+  --void:#06050a;
+  --void2:#0d0b14;
+  --void3:#15121f;
+  --void4:#1d1929;
+  --void5:#252234;
+  --frost:#eeeaff;
+  --frost2:#d8d3f5;
+  --muted:#6b6480;
+  --muted2:#42394f;
+  --b1:rgba(211,252,3,.07);
+  --b2:rgba(238,234,255,.06);
+  --b3:rgba(238,234,255,.1);
+  --disp:'Syne',sans-serif;
+  --body:'Epilogue',sans-serif;
+  --mono:'Space Mono',monospace;
+}
+html{scroll-behavior:smooth}
+body{background:var(--void);color:var(--frost);font-family:var(--body);overflow-x:hidden;cursor:none}
+::selection{background:var(--lime);color:var(--black)}
+::-webkit-scrollbar{width:3px}
+::-webkit-scrollbar-track{background:var(--void)}
+::-webkit-scrollbar-thumb{background:var(--lime)}
+a{text-decoration:none;color:inherit}
+
+/* ══════════════════════════════════════
+   CURSOR
+══════════════════════════════════════ */
+#cur{position:fixed;width:8px;height:8px;background:var(--lime);border-radius:50%;pointer-events:none;z-index:9999;transform:translate(-50%,-50%)}
+#cur2{position:fixed;width:28px;height:28px;border:1.5px solid rgba(211,252,3,.45);border-radius:50%;pointer-events:none;z-index:9998;transform:translate(-50%,-50%);transition:left .11s,top .11s}
+
+/* ══════════════════════════════════════
+   NAV
+══════════════════════════════════════ */
+#nav{
+  position:fixed;top:0;left:0;right:0;z-index:500;
+  display:flex;align-items:center;justify-content:space-between;
+  padding:1rem 4rem;
+  background:rgba(6,5,10,.93);
+  backdrop-filter:blur(22px);
+  border-bottom:1px solid var(--b2);
+  transition:padding .3s;
+}
+.nav-id{line-height:1.15}
+.nav-name{font-family:var(--disp);font-size:1.15rem;font-weight:800;color:var(--lime);letter-spacing:-.3px}
+.nav-role{font-family:var(--mono);font-size:.48rem;color:var(--muted);letter-spacing:3px;text-transform:uppercase}
+.nav-links{display:flex;gap:2.5rem;list-style:none}
+.nav-links a{font-family:var(--mono);font-size:.6rem;letter-spacing:2px;text-transform:uppercase;color:var(--muted);transition:color .2s}
+.nav-links a:hover{color:var(--lime)}
+.nav-email{
+  font-family:var(--mono);font-size:.62rem;color:var(--muted);letter-spacing:.5px;
+  transition:color .2s;
+}
+.nav-email:hover{color:var(--lime)}
+.nav-cta{
+  background:var(--lime);color:var(--black);
+  padding:.55rem 1.4rem;font-family:var(--disp);
+  font-size:.78rem;font-weight:700;letter-spacing:1px;
+  transition:background .2s,transform .15s;
+  clip-path:polygon(0 0,calc(100% - 6px) 0,100% 6px,100% 100%,6px 100%,0 calc(100% - 6px));
+}
+.nav-cta:hover{background:var(--yellow);transform:translateY(-1px)}
+
+/* ══════════════════════════════════════
+   HERO
+══════════════════════════════════════ */
+#hero{
+  min-height:100vh;padding:9rem 4rem 5rem;
+  position:relative;overflow:hidden;
+  display:grid;grid-template-columns:1.2fr 1fr;
+  gap:4rem;align-items:center;
+}
+/* animated gradient mesh bg */
+#hero::before{
+  content:'';position:absolute;inset:0;
+  background:
+    radial-gradient(ellipse 60% 50% at 10% 20%,rgba(211,252,3,.06) 0%,transparent 60%),
+    radial-gradient(ellipse 40% 40% at 85% 75%,rgba(252,48,3,.05) 0%,transparent 55%),
+    radial-gradient(ellipse 50% 60% at 60% 10%,rgba(211,252,3,.03) 0%,transparent 50%);
+  pointer-events:none;
+}
+/* grid lines */
+#hero::after{
+  content:'';position:absolute;inset:0;
+  background-image:
+    linear-gradient(var(--b1) 1px,transparent 1px),
+    linear-gradient(90deg,var(--b1) 1px,transparent 1px);
+  background-size:60px 60px;
+  pointer-events:none;opacity:.5;
+}
+.hero-left{position:relative;z-index:1}
+.hero-tag{
+  display:inline-flex;align-items:center;gap:.55rem;
+  font-family:var(--mono);font-size:.6rem;
+  letter-spacing:2.5px;text-transform:uppercase;
+  color:var(--lime);border:1px solid rgba(211,252,3,.2);
+  background:rgba(211,252,3,.05);padding:.32rem .85rem;
+  margin-bottom:2.5rem;
+  animation:up .7s ease both;
+}
+.tdot{width:5px;height:5px;background:var(--lime);border-radius:50%;animation:pulse 1.5s infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.2;transform:scale(1.7)}}
+
+.hero-name{
+  font-family:var(--disp);font-weight:800;
+  font-size:clamp(4rem,8.5vw,10rem);
+  line-height:.88;letter-spacing:-.03em;
+  color:var(--frost);
+  animation:up .8s .05s ease both;
+}
+.hero-name .jk-lime{color:var(--lime)}
+.hero-name .jk-red{color:var(--red)}
+.hero-role-line{
+  font-family:var(--mono);font-size:.78rem;
+  letter-spacing:3px;text-transform:uppercase;
+  color:var(--muted);margin:1.8rem 0;
+  display:flex;align-items:center;gap:.8rem;
+  animation:up .8s .12s ease both;
+}
+.hero-role-line::before{content:'';width:40px;height:1px;background:var(--lime);flex-shrink:0}
+.hero-desc{
+  font-size:1rem;line-height:1.9;color:var(--muted);
+  max-width:500px;margin-bottom:3rem;font-weight:300;
+  animation:up .8s .2s ease both;
+}
+.hero-desc strong{color:var(--frost);font-weight:500}
+.hero-btns{
+  display:flex;gap:1rem;flex-wrap:wrap;
+  animation:up .8s .28s ease both;
+}
+.btn-lime{
+  background:var(--lime);color:var(--black);
+  padding:.95rem 2.5rem;font-family:var(--disp);
+  font-weight:700;font-size:.85rem;letter-spacing:1px;
+  transition:background .2s,transform .15s;
+  clip-path:polygon(0 0,calc(100% - 8px) 0,100% 8px,100% 100%,8px 100%,0 calc(100% - 8px));
+}
+.btn-lime:hover{background:var(--yellow);transform:translateY(-2px)}
+.btn-border{
+  border:1px solid rgba(238,234,255,.18);color:var(--frost);
+  padding:.95rem 2.5rem;font-family:var(--disp);
+  font-weight:600;font-size:.85rem;letter-spacing:1px;
+  background:none;transition:border-color .2s,color .2s;
+  clip-path:polygon(0 0,calc(100% - 8px) 0,100% 8px,100% 100%,8px 100%,0 calc(100% - 8px));
+}
+.btn-border:hover{border-color:var(--lime);color:var(--lime)}
+
+/* hero right — personal intro + stats */
+.hero-right{
+  position:relative;z-index:1;
+  display:flex;flex-direction:column;gap:1px;
+  animation:up .9s .22s ease both;
+}
+.hero-personal{
+  background:var(--void2);
+  border:1px solid var(--b2);
+  padding:2rem;margin-bottom:1px;
+}
+.hp-tag{font-family:var(--mono);font-size:.55rem;color:var(--lime);letter-spacing:3px;text-transform:uppercase;margin-bottom:.6rem}
+.hp-text{font-size:.88rem;line-height:1.8;color:var(--muted);font-weight:300}
+.hp-text strong{color:var(--frost);font-weight:500}
+.hero-stats{
+  display:grid;grid-template-columns:1fr 1fr;
+  gap:1px;background:var(--b2);border:1px solid var(--b2);
+}
+.hs{background:var(--void2);padding:1.8rem;transition:background .2s}
+.hs:hover{background:var(--void3)}
+.hs-n{font-family:var(--disp);font-size:2.8rem;font-weight:800;color:var(--lime);line-height:1}
+.hs-n.r{color:var(--red)}
+.hs-l{font-family:var(--mono);font-size:.57rem;color:var(--muted);letter-spacing:2px;text-transform:uppercase;margin-top:.2rem}
+
+@keyframes up{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+
+/* ══════════════════════════════════════
+   TICKER
+══════════════════════════════════════ */
+.ticker{background:var(--lime);padding:.6rem 0;overflow:hidden}
+.ticker-t{display:inline-flex;animation:mq 25s linear infinite;white-space:nowrap}
+.ticker-t s{
+  font-family:var(--disp);font-size:.85rem;font-weight:700;
+  color:var(--black);letter-spacing:3px;text-transform:uppercase;
+  margin:0 1.5rem;text-decoration:none;
+}
+.ticker-t b{color:rgba(0,0,0,.3);margin:0 .4rem}
+@keyframes mq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* ══════════════════════════════════════
+   SHARED SECTION UTILS
+══════════════════════════════════════ */
+section{padding:7rem 4rem}
+.eyebrow{
+  font-family:var(--mono);font-size:.58rem;letter-spacing:3px;
+  text-transform:uppercase;color:var(--lime);
+  display:flex;align-items:center;gap:.5rem;margin-bottom:.9rem;
+}
+.eyebrow::before{content:'★';color:var(--red);font-size:.6rem}
+.sec-h{
+  font-family:var(--disp);font-weight:800;
+  font-size:clamp(2.6rem,5vw,6rem);
+  line-height:.9;letter-spacing:-.02em;color:var(--frost);
+}
+.sec-h em{font-style:italic;color:var(--lime);font-family:var(--body);font-weight:300}
+.sec-h .red{color:var(--red)}
+.sec-sub{font-size:.93rem;line-height:1.9;color:var(--muted);max-width:540px;margin-top:.8rem;font-weight:300}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+.rv.d1{transition-delay:.1s}.rv.d2{transition-delay:.2s}.rv.d3{transition-delay:.3s}
+
+/* ══════════════════════════════════════
+   ABOUT
+══════════════════════════════════════ */
+#about{background:var(--void2)}
+.about-layout{display:grid;grid-template-columns:1.1fr 1fr;gap:6rem;align-items:start}
+.about-body p{font-size:.93rem;line-height:1.95;color:var(--muted);margin-bottom:1.2rem;font-weight:300}
+.about-body p strong{color:var(--frost);font-weight:500}
+/* personal note callout */
+.personal-note{
+  border-left:3px solid var(--lime);padding:1.2rem 1.5rem;
+  background:rgba(211,252,3,.04);margin:2rem 0;
+  font-family:var(--body);font-style:italic;font-size:.9rem;
+  color:var(--frost);line-height:1.75;font-weight:300;
+}
+.expertise-grid{
+  display:grid;grid-template-columns:1fr 1fr;
+  gap:.4rem;margin-top:1.5rem;
+}
+.ex-item{
+  display:flex;align-items:center;gap:.5rem;
+  font-family:var(--mono);font-size:.65rem;
+  color:var(--muted);letter-spacing:.5px;padding:.4rem 0;
+  transition:color .2s;
+}
+.ex-item:hover{color:var(--lime)}
+.ex-item::before{content:'→';color:var(--lime);flex-shrink:0}
+
+/* right — profile card */
+.profile-card{background:var(--void3);border:1px solid var(--b2);overflow:hidden}
+.pc-banner{
+  background:var(--lime);padding:3rem 2rem;
+  text-align:center;position:relative;overflow:hidden;
+}
+.pc-banner::before{
+  content:'JK';
+  position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
+  font-family:var(--disp);font-size:8rem;font-weight:800;
+  color:rgba(0,0,0,.07);pointer-events:none;letter-spacing:-.05em;
+}
+.pc-initials{
+  font-family:var(--disp);font-size:4rem;font-weight:800;
+  color:var(--black);position:relative;z-index:1;line-height:1;
+}
+.pc-name{font-family:var(--disp);font-size:1.3rem;font-weight:700;color:var(--black);margin-top:.5rem;position:relative;z-index:1}
+.pc-title{font-family:var(--mono);font-size:.58rem;color:rgba(0,0,0,.45);letter-spacing:2.5px;text-transform:uppercase;position:relative;z-index:1;margin-top:.2rem}
+.pc-facts{display:flex;flex-direction:column;gap:1px;background:var(--b2)}
+.pf{background:var(--void3);padding:1.3rem 2rem;display:flex;align-items:center;gap:1rem;transition:background .2s}
+.pf:hover{background:var(--void4)}
+.pf-icon{font-size:1.2rem;flex-shrink:0}
+.pf-val{font-family:var(--disp);font-size:1.05rem;font-weight:700;color:var(--frost)}
+.pf-val.lime{color:var(--lime)}
+.pf-lbl{font-family:var(--mono);font-size:.55rem;color:var(--muted);letter-spacing:1.5px;text-transform:uppercase;margin-top:.1rem}
+
+/* ══════════════════════════════════════
+   SERVICES
+══════════════════════════════════════ */
+#services{background:var(--void)}
+.svc-hdr{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:end;margin-bottom:4.5rem}
+.svc-grid{
+  display:grid;grid-template-columns:repeat(4,1fr);
+  gap:1px;background:var(--b2);border:1px solid var(--b2);
+}
+.sc{
+  background:var(--void);padding:2.2rem;
+  position:relative;transition:background .3s;overflow:hidden;
+}
+.sc:hover{background:var(--void2)}
+.sc::after{
+  content:'';position:absolute;top:0;left:0;right:0;
+  height:2px;background:linear-gradient(90deg,var(--lime),var(--red));
+  transform:scaleX(0);transform-origin:left;transition:transform .4s;
+}
+.sc:hover::after{transform:scaleX(1)}
+.sc-num{font-family:var(--mono);font-size:.52rem;color:rgba(211,252,3,.25);letter-spacing:2px;margin-bottom:.7rem}
+.sc-ico{font-size:1.7rem;margin-bottom:.6rem;display:block}
+.sc-name{font-family:var(--disp);font-size:1.05rem;font-weight:700;color:var(--frost);line-height:1.25;margin-bottom:.25rem}
+.sc-tag{font-family:var(--mono);font-size:.55rem;color:var(--red);letter-spacing:2px;text-transform:uppercase;display:block;margin-bottom:1rem}
+.sc-desc{font-size:.8rem;color:var(--muted);line-height:1.82;margin-bottom:1.3rem;font-weight:300}
+.sc-list{list-style:none}
+.sc-list li{font-size:.73rem;color:var(--muted2);padding:.25rem 0 .25rem .8rem;position:relative;border-bottom:1px solid rgba(238,234,255,.04)}
+.sc-list li:last-child{border:none}
+.sc-list li::before{content:'›';position:absolute;left:0;color:var(--lime)}
+
+/* ══════════════════════════════════════
+   PROCESS
+══════════════════════════════════════ */
+#process{background:var(--void2)}
+.proc-hdr{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:end;margin-bottom:4rem}
+.proc-steps{display:grid;grid-template-columns:repeat(5,1fr);gap:1px;background:var(--b2);border:1px solid var(--b2)}
+.ps{background:var(--void2);padding:2.2rem;transition:background .3s;position:relative}
+.ps:hover{background:var(--void3)}
+.ps-num{
+  font-family:var(--disp);font-size:4rem;font-weight:800;
+  color:rgba(211,252,3,.1);line-height:1;margin-bottom:.5rem;
+  transition:color .3s;
+}
+.ps:hover .ps-num{color:rgba(211,252,3,.25)}
+.ps-title{font-family:var(--disp);font-size:1rem;font-weight:700;color:var(--frost);margin-bottom:.6rem}
+.ps-desc{font-size:.79rem;color:var(--muted);line-height:1.75;font-weight:300}
+.ps-connector{
+  position:absolute;top:2.8rem;right:-1px;
+  width:1px;height:1.5rem;background:var(--lime);
+  display:none;
+}
+.proc-steps .ps:not(:last-child) .ps-connector{display:block}
+
+/* ══════════════════════════════════════
+   TESTIMONIALS — magazine card grid
+══════════════════════════════════════ */
+#testimonials{background:var(--void);overflow:hidden;padding-left:0;padding-right:0}
+.test-head{padding:0 4rem 3.5rem;display:grid;grid-template-columns:1fr auto;gap:3rem;align-items:end}
+.test-score{
+  background:var(--lime);
+  clip-path:polygon(0 0,calc(100% - 10px) 0,100% 10px,100% 100%,10px 100%,0 calc(100% - 10px));
+  padding:2rem 2.5rem;text-align:center;flex-shrink:0;
+}
+.ts-num{font-family:var(--disp);font-size:4.5rem;font-weight:800;color:var(--black);line-height:1}
+.ts-stars{font-size:1rem;letter-spacing:4px;color:var(--red);margin:.3rem 0}
+.ts-lbl{font-family:var(--mono);font-size:.55rem;color:rgba(0,0,0,.4);letter-spacing:2px;text-transform:uppercase}
+/* dual marquee */
+.test-row{overflow:hidden;margin-bottom:1px}
+.test-track{display:inline-flex;gap:1px;animation:testL 40s linear infinite;white-space:nowrap}
+.test-track.rev{animation:testR 44s linear infinite}
+@keyframes testL{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes testR{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+.test-row:hover .test-track{animation-play-state:paused}
+.tc{
+  background:var(--void2);border:1px solid var(--b2);
+  padding:1.8rem 2rem;width:320px;flex-shrink:0;
+  display:inline-flex;flex-direction:column;
+  vertical-align:top;white-space:normal;
+  transition:background .2s;position:relative;
+}
+.tc:hover{background:var(--void3)}
+.tc-stars{color:var(--yellow);font-size:.82rem;letter-spacing:3px;margin-bottom:.8rem}
+.tc-text{
+  font-family:var(--body);font-style:italic;font-size:.86rem;
+  color:var(--frost);line-height:1.78;margin-bottom:1rem;flex:1;
+  padding-left:.8rem;border-left:2px solid rgba(211,252,3,.2);
+  font-weight:300;
+}
+.tc-name{font-family:var(--disp);font-size:.82rem;font-weight:700;color:var(--lime);margin-bottom:.1rem}
+.tc-biz{font-family:var(--mono);font-size:.6rem;color:var(--muted);letter-spacing:.5px}
+.tc-qmark{
+  position:absolute;top:1rem;right:1.2rem;
+  font-family:var(--disp);font-size:4rem;font-weight:800;line-height:1;
+  color:rgba(211,252,3,.05);pointer-events:none;
+}
+
+/* ══════════════════════════════════════
+   PLATFORMS
+══════════════════════════════════════ */
+#platforms{background:var(--void2)}
+.plat-hdr{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:end;margin-bottom:4rem}
+.plat-grid{
+  display:grid;grid-template-columns:repeat(4,1fr);
+  gap:1px;background:var(--b2);border:1px solid var(--b2);
+}
+.plat-card{
+  background:var(--void2);padding:3rem 2rem;text-align:center;
+  transition:background .3s;position:relative;overflow:hidden;
+}
+.plat-card:hover{background:var(--void3)}
+.plat-card::before{
+  content:'';position:absolute;bottom:0;left:0;right:0;
+  height:2px;background:var(--lime);
+  transform:scaleX(0);transform-origin:center;transition:transform .35s;
+}
+.plat-card:hover::before{transform:scaleX(1)}
+.plat-ico{font-size:2.5rem;margin-bottom:1rem;display:block}
+.plat-name{font-family:var(--disp);font-size:1.3rem;font-weight:700;color:var(--frost);margin-bottom:.4rem}
+.plat-desc{font-size:.8rem;color:var(--muted);line-height:1.7;font-weight:300}
+
+/* ══════════════════════════════════════
+   FAQ
+══════════════════════════════════════ */
+#faq{background:var(--void)}
+.faq-layout{display:grid;grid-template-columns:1.1fr 1fr;gap:6rem;align-items:start}
+.fq{border-bottom:1px solid rgba(238,234,255,.07)}
+.fq-q{
+  display:flex;justify-content:space-between;align-items:flex-start;
+  padding:1.4rem 0;gap:1rem;cursor:none;
+  font-size:.93rem;font-weight:500;color:var(--frost);transition:color .2s;
+}
+.fq-q:hover{color:var(--lime)}
+.fq-ico{color:var(--lime);font-family:var(--mono);font-size:1.1rem;flex-shrink:0;transition:transform .3s;line-height:1.2}
+.fq.open .fq-ico{transform:rotate(45deg)}
+.fq-a{max-height:0;overflow:hidden;font-size:.85rem;color:var(--muted);line-height:1.85;font-weight:300;transition:max-height .4s ease,padding .3s}
+.fq.open .fq-a{max-height:260px;padding-bottom:1.5rem}
+/* right contact panel */
+.faq-contact{display:flex;flex-direction:column;gap:1px;background:var(--b2);border:1px solid var(--b2)}
+.fci{background:var(--void);padding:2rem;transition:background .2s}
+.fci:hover{background:var(--void2)}
+.fci-lbl{font-family:var(--mono);font-size:.55rem;color:var(--lime);letter-spacing:3px;text-transform:uppercase;margin-bottom:.4rem}
+.fci-val{font-family:var(--disp);font-size:1.15rem;font-weight:700;color:var(--frost);line-height:1.35}
+.fci-val a{color:var(--lime);transition:color .2s}
+.fci-val a:hover{color:var(--yellow)}
+.fci-sub{font-size:.77rem;color:var(--muted);margin-top:.25rem;font-weight:300;line-height:1.65}
+
+/* ══════════════════════════════════════
+   CONTACT CTA
+══════════════════════════════════════ */
+#contact{
+  background:var(--lime);padding:8rem 4rem;
+  text-align:center;position:relative;overflow:hidden;
+}
+#contact::before{
+  content:'JK';position:absolute;inset:0;
+  display:flex;align-items:center;justify-content:center;
+  font-family:var(--disp);font-weight:800;font-size:clamp(12rem,35vw,30rem);
+  color:rgba(0,0,0,.04);pointer-events:none;letter-spacing:-.06em;line-height:1;
+}
+.cta-eye{font-family:var(--mono);font-size:.6rem;color:rgba(0,0,0,.38);letter-spacing:3px;text-transform:uppercase;margin-bottom:.8rem;position:relative;z-index:1}
+.cta-h{
+  font-family:var(--disp);font-weight:800;
+  font-size:clamp(3rem,9vw,10rem);
+  color:var(--black);line-height:.88;letter-spacing:-.03em;
+  margin-bottom:.7rem;position:relative;z-index:1;
+}
+.cta-h em{font-style:italic;font-family:var(--body);font-weight:300}
+.cta-sub{font-size:.95rem;color:rgba(0,0,0,.45);margin-bottom:3rem;position:relative;z-index:1;font-weight:300}
+.cta-btns{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;position:relative;z-index:1}
+.cta-dark{
+  background:var(--black);color:var(--lime);
+  padding:1.1rem 3rem;font-family:var(--disp);font-weight:700;
+  font-size:.85rem;letter-spacing:1px;
+  border:2px solid var(--black);transition:all .2s;
+  clip-path:polygon(0 0,calc(100% - 8px) 0,100% 8px,100% 100%,8px 100%,0 calc(100% - 8px));
+}
+.cta-dark:hover{background:transparent;color:var(--black)}
+.cta-out{
+  background:transparent;color:var(--black);
+  padding:1.1rem 3rem;font-family:var(--disp);font-weight:600;
+  font-size:.85rem;letter-spacing:1px;
+  border:2px solid rgba(0,0,0,.22);transition:all .2s;
+  clip-path:polygon(0 0,calc(100% - 8px) 0,100% 8px,100% 100%,8px 100%,0 calc(100% - 8px));
+}
+.cta-out:hover{border-color:var(--black);background:rgba(0,0,0,.07)}
+.cta-row{
+  display:flex;gap:4rem;justify-content:center;flex-wrap:wrap;
+  margin-top:4rem;padding-top:3rem;
+  border-top:1px solid rgba(0,0,0,.1);
+  position:relative;z-index:1;
+}
+.cr{display:flex;flex-direction:column;align-items:center;gap:.2rem}
+.cr-lbl{font-family:var(--mono);font-size:.53rem;letter-spacing:3px;text-transform:uppercase;color:rgba(0,0,0,.35)}
+.cr-val{font-family:var(--disp);font-weight:700;color:var(--black);font-size:1rem}
+.cr-val a{color:var(--black)}
+
+/* ══════════════════════════════════════
+   FOOTER
+══════════════════════════════════════ */
+footer{
+  background:var(--void);border-top:1px solid var(--b2);
+  padding:2.5rem 4rem;
+  display:grid;grid-template-columns:1fr auto 1fr;
+  gap:2rem;align-items:center;
+}
+.foot-brand{font-family:var(--disp);font-size:1.1rem;font-weight:800;color:var(--lime);letter-spacing:-.01em}
+.foot-brand span{font-family:var(--mono);font-size:.49rem;color:var(--muted);letter-spacing:2px;display:block;text-transform:uppercase;margin-top:.1rem}
+.foot-copy{font-family:var(--mono);font-size:.55rem;color:var(--muted);letter-spacing:1.5px;text-align:center;text-transform:uppercase;line-height:1.8}
+.foot-links{display:flex;gap:2rem;list-style:none;justify-content:flex-end}
+.foot-links a{font-family:var(--mono);font-size:.58rem;color:var(--muted);letter-spacing:2px;text-transform:uppercase;transition:color .2s}
+.foot-links a:hover{color:var(--lime)}
+
+/* ══════════════════════════════════════
+   RESPONSIVE
+══════════════════════════════════════ */
+@media(max-width:1200px){
+  .svc-grid{grid-template-columns:repeat(2,1fr)}
+  .proc-steps{grid-template-columns:repeat(3,1fr)}
+  .plat-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:1000px){
+  #hero{grid-template-columns:1fr}.hero-right{display:none}
+  .about-layout,.proc-hdr,.svc-hdr,.plat-hdr,.faq-layout,.test-head{grid-template-columns:1fr}
+  .test-score{display:none}
+}
+@media(max-width:768px){
+  #nav{padding:.8rem 1.5rem}.nav-links,.nav-email{display:none}
+  section{padding:4.5rem 1.5rem}
+  #hero{padding:7rem 1.5rem 3.5rem}
+  .svc-grid,.plat-grid,.proc-steps{grid-template-columns:1fr}
+  footer{grid-template-columns:1fr;text-align:center}
+  .foot-links{justify-content:center}
+  #contact{padding:5rem 1.5rem}
+  .cta-row{gap:2rem}
+  .expertise-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<div id="cur"></div>
+<div id="cur2"></div>
+
+<!-- NAV -->
+<nav id="nav">
+  <div class="nav-id">
+    <div class="nav-name">Jasmeet Kaur</div>
+    <div class="nav-role">Social Media Expert · Delhi</div>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#process">Process</a></li>
+    <li><a href="#testimonials">Reviews</a></li>
+    <li><a href="#faq">FAQ</a></li>
+  </ul>
+  <div style="display:flex;align-items:center;gap:1.2rem">
+    <a href="mailto:Jasmeetkaursales@gmail.com" class="nav-email">Jasmeetkaursales@gmail.com</a>
+    <a href="mailto:Jasmeetkaursales@gmail.com" class="nav-cta">Get in Touch</a>
+  </div>
+</nav>
+
+<!-- ═══ HERO ═══ -->
+<section id="hero">
+  <div class="hero-left">
+    <div class="hero-tag"><span class="tdot"></span>Delhi, India — Social Media Specialist</div>
+    <div class="hero-name">
+      JASMEET<br>
+      <span class="jk-lime">KAUR</span><br>
+      <span style="font-size:.55em;color:var(--muted);letter-spacing:-.01em">SOCIAL <span class="jk-red">MEDIA</span></span>
+    </div>
+    <div class="hero-role-line">Social Media Expert in Delhi</div>
+    <p class="hero-desc">
+      <strong>Not an agency. Just me</strong> — working directly on your brand's social presence. I personally handle Instagram, Facebook, LinkedIn, and YouTube strategy for Delhi businesses that want <strong>real growth, real engagement, and real results.</strong>
+    </p>
+    <div class="hero-btns">
+      <a href="mailto:Jasmeetkaursales@gmail.com" class="btn-lime">✉ Let's Talk</a>
+      <a href="#services" class="btn-border">See My Services</a>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <div class="hero-personal">
+      <div class="hp-tag">// The difference</div>
+      <p class="hp-text">When you work with me, <strong>you are dealing with me directly.</strong> I write your strategy, create your content, run your campaigns, and report to you personally — every single month. No junior team. No outsourcing. Just focused, personal attention on your brand's growth.</p>
+    </div>
+    <div class="hero-stats">
+      <div class="hs"><div class="hs-n">5+</div><div class="hs-l">Years Experience</div></div>
+      <div class="hs"><div class="hs-n r">80+</div><div class="hs-l">Brands Grown</div></div>
+      <div class="hs"><div class="hs-n">4</div><div class="hs-l">Platforms Mastered</div></div>
+      <div class="hs"><div class="hs-n r">100%</div><div class="hs-l">Personal Attention</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- TICKER -->
+<div class="ticker">
+  <div class="ticker-t">
+    <s>INSTAGRAM GROWTH</s><b>✦</b><s>FACEBOOK ADS</s><b>✦</b>
+    <s>LINKEDIN BRANDING</s><b>✦</b><s>YOUTUBE STRATEGY</s><b>✦</b>
+    <s>CONTENT PLANNING</s><b>✦</b><s>PAID CAMPAIGNS</s><b>✦</b>
+    <s>COMMUNITY GROWTH</s><b>✦</b><s>DELHI SOCIAL MEDIA EXPERT</s><b>✦</b>
+    <s>INSTAGRAM GROWTH</s><b>✦</b><s>FACEBOOK ADS</s><b>✦</b>
+    <s>LINKEDIN BRANDING</s><b>✦</b><s>YOUTUBE STRATEGY</s><b>✦</b>
+    <s>CONTENT PLANNING</s><b>✦</b><s>PAID CAMPAIGNS</s><b>✦</b>
+    <s>COMMUNITY GROWTH</s><b>✦</b><s>DELHI SOCIAL MEDIA EXPERT</s><b>✦</b>
+  </div>
+</div>
+
+<!-- ═══ ABOUT ═══ -->
+<section id="about">
+  <div class="about-layout">
+    <div class="rv">
+      <div class="eyebrow">About Me</div>
+      <h2 class="sec-h">I AM JASMEET<br><em>Kaur</em> — NOT AN<br>AGENCY</h2>
+      <div class="about-body" style="margin-top:2rem">
+        <p>I am a <strong>solo social media expert</strong> based in Delhi. I work directly with business owners, creators, and entrepreneurs who want real, measurable growth on social media — without handing their brand to an agency and never knowing who is actually doing the work.</p>
+        <p>Over the last <strong>5+ years</strong> I have helped 80+ Delhi businesses and personal brands grow their Instagram, Facebook, LinkedIn, and YouTube presence from scratch — or turned stagnant, low-engagement profiles into active, converting communities.</p>
+        <p>I handle everything personally: <strong>strategy, content planning, copywriting, scheduling, analytics, and paid campaign management.</strong> Every client gets my full attention, not a templated package handed to a junior.</p>
+      </div>
+      <div class="personal-note">
+        "When you work with me, you are not dealing with a team you never meet. You are dealing with me — directly. I answer your messages, build your strategy, write your captions, analyse your data, and report to you personally. That is the difference."
+      </div>
+      <div class="expertise-grid">
+        <span class="ex-item">Instagram Growth & Reels Strategy</span>
+        <span class="ex-item">Facebook Page & Ad Management</span>
+        <span class="ex-item">LinkedIn Personal Branding</span>
+        <span class="ex-item">YouTube Channel Strategy</span>
+        <span class="ex-item">Content Calendar Planning</span>
+        <span class="ex-item">Paid Social Campaigns</span>
+        <span class="ex-item">Brand Voice Development</span>
+        <span class="ex-item">Audience & Competitor Research</span>
+        <span class="ex-item">Community Management</span>
+        <span class="ex-item">Monthly Analytics Reporting</span>
+      </div>
+    </div>
+
+    <div class="rv d2">
+      <div class="profile-card">
+        <div class="pc-banner">
+          <div class="pc-initials">JK</div>
+          <div class="pc-name">Jasmeet Kaur</div>
+          <div class="pc-title">Social Media Expert · Delhi</div>
+        </div>
+        <div class="pc-facts">
+          <div class="pf"><span class="pf-icon">📍</span><div><div class="pf-val">Delhi, India</div><div class="pf-lbl">Based</div></div></div>
+          <div class="pf"><span class="pf-icon">⏱️</span><div><div class="pf-val lime">5+ Years</div><div class="pf-lbl">Experience</div></div></div>
+          <div class="pf"><span class="pf-icon">🚀</span><div><div class="pf-val">80+ Brands</div><div class="pf-lbl">Grown Personally</div></div></div>
+          <div class="pf"><span class="pf-icon">📱</span><div><div class="pf-val lime">IG · FB · LI · YT</div><div class="pf-lbl">Platforms I Specialise In</div></div></div>
+          <div class="pf"><span class="pf-icon">✉️</span><div><div class="pf-val" style="font-size:.85rem"><a href="mailto:Jasmeetkaursales@gmail.com" style="color:var(--lime)">Jasmeetkaursales@gmail.com</a></div><div class="pf-lbl">Email</div></div></div>
+          <div class="pf"><span class="pf-icon">👤</span><div><div class="pf-val" style="font-size:.9rem">Solo — just me</div><div class="pf-lbl">No team. No outsourcing. Just personal service.</div></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ SERVICES ═══ -->
+<section id="services">
+  <div class="svc-hdr rv">
+    <div>
+      <div class="eyebrow">What I Do</div>
+      <h2 class="sec-h">MY <em>Social Media</em><br>SERVICES</h2>
+    </div>
+    <p class="sec-sub" style="margin-bottom:0">Every service is handled personally by me — strategy, execution, reporting. No templates, no juniors, no guesswork.</p>
+  </div>
+  <div class="svc-grid rv">
+    <div class="sc"><div class="sc-num">01</div><span class="sc-ico">📸</span><div class="sc-name">Instagram Growth & Strategy</div><span class="sc-tag">Build a profile that converts</span><p class="sc-desc">Full Instagram management — profile audit, content aesthetic, monthly calendar, caption writing, scheduling, and Reels strategy. I build organic reach and an audience that buys. Your profile looks credible, posts get shared, and the community keeps growing month after month.</p><ul class="sc-list"><li>Profile Audit & Optimisation</li><li>Monthly Content Calendar</li><li>Caption Writing & Scheduling</li><li>Reels Strategy & Scripts</li><li>Hashtag Research</li><li>Weekly Analytics Reports</li></ul></div>
+    <div class="sc"><div class="sc-num">02</div><span class="sc-ico">📘</span><div class="sc-name">Facebook Page Management</div><span class="sc-tag">Turn your page into a lead machine</span><p class="sc-desc">Facebook remains a high-ROI platform for Delhi businesses when managed correctly. I handle page optimisation, content strategy, consistent posting, and targeted paid ad campaigns that generate real leads and enquiries — brand awareness, local reach, or direct conversion campaigns.</p><ul class="sc-list"><li>Page Setup & Optimisation</li><li>Content Strategy & Posting</li><li>Targeted Ad Management</li><li>Audience & Retargeting</li><li>Lead Generation Campaigns</li><li>Monthly Insights & Reporting</li></ul></div>
+    <div class="sc"><div class="sc-num">03</div><span class="sc-ico">💼</span><div class="sc-name">LinkedIn Branding</div><span class="sc-tag">Build authority in your space</span><p class="sc-desc">LinkedIn requires a completely different approach to Instagram. I build your LinkedIn presence from profile level up — headline optimisation, About section, thought leadership content, connection strategy, and engagement tactics that put you in front of the right decision-makers.</p><ul class="sc-list"><li>Profile & Headline Optimisation</li><li>Thought Leadership Content</li><li>Post Writing & Scheduling</li><li>Network Growth Strategy</li><li>LinkedIn Ads (if needed)</li><li>Lead Generation Planning</li></ul></div>
+    <div class="sc"><div class="sc-num">04</div><span class="sc-ico">▶️</span><div class="sc-name">YouTube Channel Strategy</div><span class="sc-tag">Make YouTube a long-term asset</span><p class="sc-desc">YouTube is the world's second largest search engine and the best platform for long-term credibility. I develop niche positioning, content pillars, SEO-optimised titles, thumbnail direction, upload schedule, and community management — a channel that grows and sends qualified leads to your business.</p><ul class="sc-list"><li>Channel Audit & Positioning</li><li>Content Pillar Planning</li><li>SEO-Optimised Titles & Descriptions</li><li>Thumbnail Brief & Direction</li><li>Upload Schedule Planning</li><li>Performance Analytics Review</li></ul></div>
+    <div class="sc"><div class="sc-num">05</div><span class="sc-ico">🎯</span><div class="sc-name">Paid Social Advertising</div><span class="sc-tag">Ad spend that earns more than it costs</span><p class="sc-desc">I plan, set up, launch, and manage paid campaigns on Meta (Facebook + Instagram) and LinkedIn built around your actual business goals — awareness, lead generation, website traffic, or sales. Creative direction, audience targeting, A/B testing, budget optimisation, and clear monthly ROI reporting.</p><ul class="sc-list"><li>Campaign Strategy & Goal Setting</li><li>Ad Creative Direction & Copy</li><li>Audience Targeting</li><li>A/B Testing & Optimisation</li><li>Budget Management & Scaling</li><li>Monthly ROI Reporting</li></ul></div>
+    <div class="sc"><div class="sc-num">06</div><span class="sc-ico">✍️</span><div class="sc-name">Content Planning & Copywriting</div><span class="sc-tag">Words that make people stop scrolling</span><p class="sc-desc">I develop a monthly content calendar, write every caption in your brand voice, plan content themes aligned with your business goals, and create detailed visual briefs. For personal brands, I develop your unique voice so your content sounds like you — only sharper and more effective.</p><ul class="sc-list"><li>Monthly Content Calendar</li><li>Caption & Post Copywriting</li><li>Brand Voice Development</li><li>Content Theme Planning</li><li>Visual Content Briefs</li><li>Reel Script Writing</li></ul></div>
+    <div class="sc"><div class="sc-num">07</div><span class="sc-ico">📊</span><div class="sc-name">Social Media Audit & Strategy</div><span class="sc-tag">Start with clarity — not guesswork</span><p class="sc-desc">A comprehensive audit of all active platforms — what is working, what is hurting you, what competitors are doing, and where the biggest opportunities lie. You get a full written strategy document with clear, prioritised recommendations you can act on immediately.</p><ul class="sc-list"><li>Full Platform Audit</li><li>Competitor Research</li><li>Audience & Demographic Insights</li><li>Content Gap Analysis</li><li>3-Month Growth Strategy</li><li>Priority Action Plan</li></ul></div>
+    <div class="sc"><div class="sc-num">08</div><span class="sc-ico">🤝</span><div class="sc-name">Community Management</div><span class="sc-tag">Keep your audience engaged and loyal</span><p class="sc-desc">Growing followers is only half the job. I manage your social media community daily — every comment gets a thoughtful response, every DM followed up professionally, negative feedback handled gracefully. Active community management also signals to algorithms that your content deserves amplification.</p><ul class="sc-list"><li>Daily Comment & DM Responses</li><li>Community Engagement Strategy</li><li>Negative Feedback Management</li><li>Follower Relationship Building</li><li>Engagement Rate Monitoring</li><li>Weekly Activity Reports</li></ul></div>
+  </div>
+</section>
+
+<!-- ═══ PLATFORMS ═══ -->
+<section id="platforms" style="padding-top:0;background:var(--void)">
+  <div class="plat-hdr rv" style="padding-top:5rem;border-top:1px solid var(--b2)">
+    <div>
+      <div class="eyebrow">Platforms</div>
+      <h2 class="sec-h">4 PLATFORMS.<br><em>One Expert.</em></h2>
+    </div>
+    <p class="sec-sub" style="margin-bottom:0">I specialise deeply in four platforms — not spread thin across ten. Deep expertise beats shallow presence every time.</p>
+  </div>
+  <div class="plat-grid rv">
+    <div class="plat-card"><span class="plat-ico">📸</span><div class="plat-name">Instagram</div><p class="plat-desc">Reels strategy, profile optimisation, content calendars, caption writing, and growth tactics that build an audience which actually buys.</p></div>
+    <div class="plat-card"><span class="plat-ico">📘</span><div class="plat-name">Facebook</div><p class="plat-desc">Page management, targeted ad campaigns, lead generation funnels, and audience building for Delhi businesses with real ROI.</p></div>
+    <div class="plat-card"><span class="plat-ico">💼</span><div class="plat-name">LinkedIn</div><p class="plat-desc">Personal and business branding, thought leadership content, professional network growth, and B2B lead generation strategies.</p></div>
+    <div class="plat-card"><span class="plat-ico">▶️</span><div class="plat-name">YouTube</div><p class="plat-desc">Channel strategy, video SEO, content planning, and audience growth that turns YouTube into a long-term organic lead source.</p></div>
+  </div>
+</section>
+
+<!-- ═══ PROCESS ═══ -->
+<section id="process">
+  <div class="proc-hdr rv">
+    <div>
+      <div class="eyebrow">How I Work</div>
+      <h2 class="sec-h">MY <em>Simple</em><br>5-STEP PROCESS</h2>
+    </div>
+    <p class="sec-sub" style="margin-bottom:0">Clear, transparent, and collaborative from start to finish — so you always know exactly what is happening and why.</p>
+  </div>
+  <div class="proc-steps rv">
+    <div class="ps"><div class="ps-num">01</div><div class="ps-title">Discovery Call</div><p class="ps-desc">We start with a free 30-minute call where you tell me about your business and goals. I listen carefully — no pitch, no pressure.</p></div>
+    <div class="ps"><div class="ps-num">02</div><div class="ps-title">Full Audit</div><p class="ps-desc">I audit all your active social platforms, analyse competitors, research your audience, and identify the biggest growth opportunities.</p></div>
+    <div class="ps"><div class="ps-num">03</div><div class="ps-title">Custom Strategy</div><p class="ps-desc">Based on the audit, I build a personalised 3-month strategy covering platform priorities, content types, tone, and key milestones.</p></div>
+    <div class="ps"><div class="ps-num">04</div><div class="ps-title">Execution</div><p class="ps-desc">I handle day-to-day work — content planning, caption writing, scheduling, community management, and paid campaign management.</p></div>
+    <div class="ps"><div class="ps-num">05</div><div class="ps-title">Report & Review</div><p class="ps-desc">Every month you receive a clear performance report with reach, engagement, follower growth, and honest commentary on next steps.</p></div>
+  </div>
+</section>
+
+<!-- ═══ TESTIMONIALS ═══ -->
+<section id="testimonials">
+  <div class="test-head rv">
+    <div>
+      <div class="eyebrow">What Clients Say</div>
+      <h2 class="sec-h">20 REAL <em>Reviews</em><br>FROM REAL CLIENTS</h2>
+      <p class="sec-sub">Honest feedback from business owners and personal brands I have worked with directly across Delhi and NCR.</p>
+    </div>
+    <div class="test-score">
+      <div class="ts-num">5.0</div>
+      <div class="ts-stars">★★★★★</div>
+      <div class="ts-lbl">Client Rating</div>
+    </div>
+  </div>
+  <div class="test-row"><div class="test-track" id="tr1"></div></div>
+  <div style="height:1px;background:var(--b2)"></div>
+  <div class="test-row"><div class="test-track rev" id="tr2"></div></div>
+</section>
+
+<!-- ═══ FAQ ═══ -->
+<section id="faq">
+  <div class="faq-layout">
+    <div class="rv">
+      <div class="eyebrow">FAQ</div>
+      <h2 class="sec-h">COMMON<br><em>Questions</em></h2>
+      <p class="sec-sub">Everything you need to know before getting in touch.</p>
+      <div id="faqList" style="margin-top:2.5rem"></div>
+    </div>
+    <div class="rv d2">
+      <div class="faq-contact">
+        <div class="fci">
+          <div class="fci-lbl">Email Me</div>
+          <div class="fci-val" style="font-size:.95rem"><a href="mailto:Jasmeetkaursales@gmail.com">Jasmeetkaursales@gmail.com</a></div>
+          <div class="fci-sub">Email me with a brief about your business and what you need. I will reply personally within 24 hours.</div>
+        </div>
+        <div class="fci">
+          <div class="fci-lbl">Location</div>
+          <div class="fci-val">Delhi, India</div>
+          <div class="fci-sub">I am based in Delhi and work with clients remotely across India.</div>
+        </div>
+        <div class="fci">
+          <div class="fci-lbl">Who I Am</div>
+          <div class="fci-val">Jasmeet Kaur</div>
+          <div class="fci-sub">A solo social media expert — not an agency. You work with me directly for every part of the project.</div>
+        </div>
+        <div class="fci">
+          <div class="fci-lbl">Platforms</div>
+          <div class="fci-val" style="font-size:.92rem;line-height:1.5">Instagram · Facebook<br>LinkedIn · YouTube</div>
+          <div class="fci-sub">Deep expertise in 4 platforms — not spread thin across ten.</div>
+        </div>
+        <div class="fci">
+          <div class="fci-lbl">Getting Started</div>
+          <div class="fci-val" style="font-size:.9rem">Free Discovery Call</div>
+          <div class="fci-sub">Email me and we'll schedule a free 30-minute call to figure out the best way I can help your business grow.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CONTACT CTA ═══ -->
+<section id="contact">
+  <p class="cta-eye">// Ready to grow your social media?</p>
+  <h2 class="cta-h">LET'S WORK<br><em>Together</em></h2>
+  <p class="cta-sub">Personal social media strategy, built around your business. Let's talk.</p>
+  <div class="cta-btns">
+    <a href="mailto:Jasmeetkaursales@gmail.com" class="cta-dark">✉ Email Jasmeet</a>
+    <a href="#services" class="cta-out">↓ See All Services</a>
+  </div>
+  <div class="cta-row">
+    <div class="cr"><span class="cr-lbl">Email</span><span class="cr-val" style="font-size:.82rem"><a href="mailto:Jasmeetkaursales@gmail.com">Jasmeetkaursales@gmail.com</a></span></div>
+    <div class="cr"><span class="cr-lbl">Based In</span><span class="cr-val">Delhi, India</span></div>
+    <div class="cr"><span class="cr-lbl">Experience</span><span class="cr-val">5+ Years</span></div>
+    <div class="cr"><span class="cr-lbl">Brands Grown</span><span class="cr-val">80+</span></div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="foot-brand">
+    Jasmeet Kaur
+    <span>Social Media Expert · Delhi, India</span>
+  </div>
+  <div class="foot-copy">© 2026 JASMEET KAUR<br>SOCIAL MEDIA EXPERT IN DELHI</div>
+  <ul class="foot-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#testimonials">Reviews</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</footer>
+
+<script>
+/* CURSOR */
+const cur=document.getElementById('cur'),cur2=document.getElementById('cur2');
+let mx=0,my=0,rx=0,ry=0;
+document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;cur.style.left=mx+'px';cur.style.top=my+'px'});
+(function loop(){rx+=(mx-rx)*.13;ry+=(my-ry)*.13;cur2.style.left=rx+'px';cur2.style.top=ry+'px';requestAnimationFrame(loop)})();
+
+/* REVEAL */
+const rv=document.querySelectorAll('.rv');
+const io=new IntersectionObserver(e=>{e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('in')})},{threshold:.07});
+rv.forEach(r=>io.observe(r));
+
+/* TESTIMONIALS — 20 real reviews */
+const testimonials=[
+  {name:"Rohit Mehta",       biz:"Restaurant Owner, Delhi",      text:"Jasmeet completely transformed our Instagram. We went from 400 followers with almost no engagement to over 6,000 active followers in four months. Our table bookings through Instagram DMs doubled. She genuinely cares about results."},
+  {name:"Priya Sharma",      biz:"Fashion Boutique, Karol Bagh", text:"I was skeptical about hiring a social media person at first. But within 6 weeks of working with Jasmeet, our Reels started getting thousands of views and our online orders increased noticeably. She knows exactly what works."},
+  {name:"Vikram Anand",      biz:"Business Coach, Delhi NCR",    text:"Jasmeet built my LinkedIn presence from scratch. My profile went from invisible to getting regular connection requests from senior professionals and CEOs. I have generated three high-value consulting clients directly through LinkedIn."},
+  {name:"Sneha Kapoor",      biz:"Skincare Brand, Noida",        text:"She is not just a content poster — she is a genuine strategist. Jasmeet understood our brand voice immediately and the content she creates feels like it was written by someone who lives skincare. Our engagement rate is up 3x."},
+  {name:"Arjun Malhotra",    biz:"Real Estate Agent, Gurugram",  text:"I have worked with two agencies before and never got results like this. Jasmeet's personal attention and deep understanding of my audience made all the difference. My Facebook leads tripled in the first two months."},
+  {name:"Deepika Verma",     biz:"Yoga Studio, Rohini",          text:"Working with Jasmeet feels like having a creative partner who is as invested in your business as you are. Our studio's Instagram now looks beautiful and our class bookings through social media have gone up significantly."},
+  {name:"Suresh Nair",       biz:"IT Company, Noida",            text:"Jasmeet took over our LinkedIn company page and transformed it into a professional, engaging platform. We now get regular enquiries from businesses who found us through LinkedIn. The ROI has been excellent."},
+  {name:"Ananya Singh",      biz:"Personal Stylist, Delhi",      text:"She helped me find my voice on Instagram and build a personal brand I am genuinely proud of. My follower count grew but more importantly — the right people are following me now. I get paid collaboration requests every week."},
+  {name:"Rahul Batra",       biz:"Cafe Owner, Lajpat Nagar",     text:"Jasmeet's content strategy for our cafe's Instagram was spot on. Beautiful food content, engaging Stories, and well-targeted ads that brought actual footfall. We see new faces regularly who say they found us on Instagram."},
+  {name:"Meena Agarwal",     biz:"EdTech Startup, Delhi",        text:"Our YouTube channel was completely stagnant. Jasmeet restructured our content strategy, optimised all our video SEO, and within three months our subscribers doubled and videos started appearing in search results. Game-changing."},
+  {name:"Karan Joshi",       biz:"Fitness Trainer, Dwarka",      text:"As a fitness trainer I needed social media that got me clients. Jasmeet's Instagram strategy did exactly that. I am now fully booked with online coaching clients, many of whom found me through Reels she helped plan."},
+  {name:"Nisha Gupta",       biz:"Interior Designer, Delhi",     text:"Jasmeet understood the visual nature of my business immediately. The Instagram grid she designed for my profile is stunning and the engagement I get on project posts is incredible. I have received multiple enquiries from Instagram alone."},
+  {name:"Tarun Khanna",      biz:"Jewellery Brand, Chandni Chowk",text:"We had never invested in social media before. Jasmeet built our entire presence from zero — Facebook, Instagram, and content strategy. Our online enquiries multiplied and the investment paid for itself within the first month."},
+  {name:"Pooja Sethi",       biz:"HR Consultant, Delhi",         text:"Jasmeet helped me build a strong personal brand on LinkedIn that positions me as an authority in HR. I now get speaking invitations and consulting enquiries through LinkedIn regularly. The quality of her strategy is exceptional."},
+  {name:"Amit Chaudhary",    biz:"Photography Studio, Delhi",    text:"Social media for photography is all about visuals and storytelling. Jasmeet nailed both. She developed a beautiful content strategy, wrote compelling captions, and our booking enquiries through Instagram increased by over 60% in 90 days."},
+  {name:"Sunita Rao",        biz:"Ayurvedic Products, Delhi",    text:"I love that Jasmeet works personally and not through a team. She knows our brand inside out and every piece of content she creates reflects that understanding. Our social media feels authentic and our community engagement is the best ever."},
+  {name:"Dev Sharma",        biz:"Law Firm, Central Delhi",      text:"We were completely new to social media as a law firm. Jasmeet helped us understand how LinkedIn and content marketing could generate leads for a professional service. Her strategy was thoughtful and results were tangible within weeks."},
+  {name:"Riya Malviya",      biz:"Makeup Artist, South Delhi",   text:"Jasmeet's Reels strategy for my profile was incredible. She helped me plan content that showcases my work in the best light and my follower count grew from 1,200 to over 9,000 in five months. My bookings are now fully sold out."},
+  {name:"Aditya Kapoor",     biz:"D2C Brand, Delhi NCR",         text:"Running paid Facebook and Instagram ads had always confused us. Jasmeet made it simple, set up properly structured campaigns, and delivered a 4x ROAS within the first month of managing our ad account. Very impressed with her expertise."},
+  {name:"Leena Trivedi",     biz:"Life Coach, Delhi",            text:"Jasmeet understood my brand, my voice, and my audience from our very first conversation. The personal branding content she developed for my Instagram and LinkedIn has helped me attract exactly the type of clients I want to work with."}
+];
+
+function makeCard(t){
+  return `<div class="tc"><div class="tc-qmark">"</div><div class="tc-stars">★★★★★</div><p class="tc-text">${t.text}</p><div class="tc-name">${t.name}</div><div class="tc-biz">${t.biz}</div></div>`;
+}
+const half=Math.ceil(testimonials.length/2);
+const t1=testimonials.slice(0,half),t2=testimonials.slice(half);
+document.getElementById('tr1').innerHTML=[...t1,...t1].map(makeCard).join('');
+document.getElementById('tr2').innerHTML=[...t2,...t2].map(makeCard).join('');
+
+/* FAQ */
+const faqs=[
+  {q:"Is this an agency or do you personally do the work?",a:"It is just me — Jasmeet Kaur. I personally handle everything for every client I work with. There is no junior team, no outsourcing. When you book me, you get me — for strategy, content, execution, and reporting."},
+  {q:"Which social media platforms do you work on?",a:"I specialise in Instagram, Facebook, LinkedIn, and YouTube. Depending on your business type and audience, I will help you prioritise the platforms that will deliver the best results for you."},
+  {q:"How do we get started?",a:"Email me at Jasmeetkaursales@gmail.com and tell me a bit about your business and what you need help with. I will reply personally and we can schedule a free discovery call to figure out the best way I can help."},
+  {q:"Do you work with businesses outside Delhi?",a:"Yes. While I am based in Delhi, I work with clients remotely across India. All communication, strategy, and reporting is done digitally so location is not a barrier."},
+  {q:"How long before we see results?",a:"Organic growth typically shows meaningful results within 60 to 90 days with consistent execution. Paid campaigns can deliver results within the first 2 to 4 weeks. I set realistic expectations with every client from the start."},
+  {q:"Do you run paid ads?",a:"Yes. I manage paid social campaigns on Meta (Facebook and Instagram) and LinkedIn. Ad spend is the client's own budget — I handle the strategy, setup, management, and reporting for a fixed monthly fee."}
+];
+const fl=document.getElementById('faqList');
+fl.innerHTML=faqs.map((f,i)=>`<div class="fq" id="fq${i}"><div class="fq-q" onclick="tf(${i})"><span>${f.q}</span><span class="fq-ico">+</span></div><div class="fq-a">${f.a}</div></div>`).join('');
+function tf(i){const el=document.getElementById('fq'+i);const o=el.classList.contains('open');document.querySelectorAll('.fq').forEach(e=>e.classList.remove('open'));if(!o)el.classList.add('open')}
+
+/* NAV SHRINK */
+const nav=document.getElementById('nav');
+window.addEventListener('scroll',()=>{nav.style.padding=scrollY>60?'.65rem 4rem':'1rem 4rem'});
+</script>
+</body>
+</html>
